@@ -2,19 +2,6 @@
 
 Tienda en línea de productos para desarrolladores frontend, construida con HTML5 y CSS3 puro. Proyecto de práctica con enfoque en CSS Grid, diseño responsive y metodología BEM.
 
-## 🌐 Demo en vivo
-
-> [Ver sitio en GitHub Pages](https://TU_USUARIO.github.io/frontend-store)
-> *(Actualiza este enlace luego de activar GitHub Pages)*
-
----
-
-## 📸 Preview
-
-![Preview Frontend Store](img/grafico1.jpg)
-
----
-
 ## 📁 Estructura del proyecto
 
 ```
